@@ -8,7 +8,7 @@ We are Austin Nifong ("Company," "we," "us," "our").
 
 We operate the mobile application Streaks: Minimal Habit Tracker (the "App"), as well as any other related products and services that refer or link to these legal terms (the "Legal Terms") (collectively, the "Services").
 
-You can contact us by email at contact@pickloapp.com or by mail to __________, __________, __________.
+You can contact us by email at contact@pickloapp.com.
 
 These Legal Terms constitute a legally binding agreement made between you, whether personally or on behalf of an entity ("you"), and Austin Nifong, concerning your access to and use of the Services. You agree that by accessing the Services, you have read, understood, and agreed to be bound by all of these Legal Terms. IF YOU DO NOT AGREE WITH ALL OF THESE LEGAL TERMS, THEN YOU ARE EXPRESSLY PROHIBITED FROM USING THE SERVICES AND YOU MUST DISCONTINUE USE IMMEDIATELY.
 
